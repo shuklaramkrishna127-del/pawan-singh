@@ -1,26 +1,22 @@
 {
   "name": "pawan-singh-portfolio",
+  "private": true,
   "version": "1.0.0",
-  "description": "A personal portfolio for Pawan Singh showcasing skills, experience, and projects.",
-  "main": "src/main.jsx",
+  "type": "module",
+
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "serve": "vite preview"
+    "preview": "vite preview"
   },
+
   "dependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
+
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^3.0.0"
-  },
-  "keywords": [
-    "portfolio",
-    "react",
-    "vite"
-  ],
-  "author": "Pawan Singh",
-  "license": "MIT"
+    "vite": "^5.4.10"
+  }
 }
